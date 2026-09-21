@@ -62,9 +62,9 @@ pluralizelisttitles = false
     weight     = 8
 
 [[menu.main]]
-    name       = "Wiki"
-    identifier = "menu.wiki"
-    url        = "https://wiki.v-os.dev"
+    name       = "Docs"
+    identifier = "menu.docs"
+    url        = "https://docs.v-os.dev"
     weight     = 9
 
 # Top bar social links menu
